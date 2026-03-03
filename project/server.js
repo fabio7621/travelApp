@@ -1,5 +1,6 @@
 require('dotenv').config();
 const express = require('express');
+const path = require('path');
 const connectDB = require('./config/db');
 
 const authRoutes = require('./routes/auth');
@@ -11,6 +12,7 @@ const PORT = process.env.PORT || 3000;
 connectDB();
 
 app.use(express.json());
+app.use('/mock-data', express.static(path.join(__dirname, 'data')));
 
 app.get('/', (req, res) => {
   res.send('Travel Footprint API is running');

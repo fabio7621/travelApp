@@ -1,0 +1,43 @@
+[
+  {
+    "_id": "66a000000000000000000001",
+    "user_id": "65f000000000000000000001",
+    "title": "台北兩天一夜",
+    "content": "第一天逛中山，第二天去九份，拍了很多照片。",
+    "image": "https://picsum.photos/id/1025/1200/800",
+    "images": [
+      "https://picsum.photos/id/1040/1200/800",
+      "https://picsum.photos/id/1050/1200/800"
+    ],
+    "menu_images": [
+      "https://picsum.photos/id/1080/1200/800"
+    ],
+    "rating": 5,
+    "location_name": "九份老街",
+    "address": "224 新北市瑞芳區基山街",
+    "lat": 25.1099,
+    "lng": 121.8442,
+    "tags": ["台北", "九份", "美食"],
+    "created_at": "2026-03-03T11:00:00.000Z",
+    "updated_at": "2026-03-03T11:00:00.000Z"
+  },
+  {
+    "_id": "66a000000000000000000002",
+    "user_id": "65f000000000000000000002",
+    "title": "台中咖啡店巡禮",
+    "content": "去了三家咖啡店，推薦第二家甜點。",
+    "image": "https://picsum.photos/id/1062/1200/800",
+    "images": [
+      "https://picsum.photos/id/1060/1200/800"
+    ],
+    "menu_images": [],
+    "rating": 4,
+    "location_name": "審計新村",
+    "address": "403 台中市西區民生路368巷",
+    "lat": 24.1477,
+    "lng": 120.6624,
+    "tags": ["台中", "咖啡", "甜點"],
+    "created_at": "2026-03-03T12:00:00.000Z",
+    "updated_at": "2026-03-03T12:00:00.000Z"
+  }
+]
